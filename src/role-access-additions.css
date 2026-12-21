@@ -1,0 +1,8 @@
+
+/* Role-specific preview workspaces */
+.role-home .role-panel{margin-top:16px;padding:19px}
+.role-empty{display:flex;flex-direction:column;align-items:center;gap:9px;padding:38px 20px;text-align:center;color:#929aa6}
+.role-empty svg{color:#9aa5b3}
+.role-empty strong{color:#354052;font-size:12px}
+.role-empty span{max-width:560px;color:#8992a0;font-size:10px;line-height:1.7}
+.role-empty.compact{padding:23px 18px}

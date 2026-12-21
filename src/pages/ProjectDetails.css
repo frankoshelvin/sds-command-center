@@ -1,0 +1,78 @@
+
+.project-details-page{max-width:1500px;margin:0 auto;padding-bottom:35px;color:#30394a}
+.project-details-page .back-button{display:inline-flex;align-items:center;gap:7px;margin:0 0 18px;padding:7px 0;border:0;background:transparent;color:#7b8492;font:600 11px Inter,Arial,sans-serif;cursor:pointer}
+.project-details-page .back-button:hover{color:#8d211b}
+.project-details-page .details-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px}
+.project-details-page .details-heading .eyebrow{margin-bottom:8px;color:#8d211b;font-size:9px;font-weight:800;letter-spacing:.15em}
+.project-details-page .details-heading h1{margin:0;color:#202a39;font-size:25px;line-height:1.2;font-weight:800;letter-spacing:-.04em}
+.project-details-page .details-heading p{margin:7px 0 0;color:#858e9b;font-size:11px}
+.project-details-page .details-tabs{display:flex;gap:22px;margin-bottom:18px;border-bottom:1px solid #e8ebf0;overflow-x:auto}
+.project-details-page .details-tab{flex:0 0 auto;padding:12px 2px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:#858e9b;font-size:10px;font-weight:650;white-space:nowrap;cursor:pointer}
+.project-details-page .details-tab:hover{color:#8d211b}
+.project-details-page .details-tab.active{border-bottom-color:#8d211b;color:#8d211b}
+.project-details-page .details-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.85fr);gap:16px;align-items:start}
+.project-details-page .details-main-column,.project-details-page .details-side-column{display:flex;flex-direction:column;gap:15px;min-width:0}
+.project-details-page .details-panel{margin:0 0 15px;padding:19px;background:#fff;border:1px solid #e8ebf0;border-radius:10px;box-shadow:0 2px 8px #1b2b4008}
+.project-details-page .details-main-column .details-panel,.project-details-page .details-side-column .details-panel{margin-bottom:0}
+.project-details-page .details-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.project-details-page .details-panel-heading>div{display:flex;align-items:center;gap:9px;color:#8d211b}
+.project-details-page .details-panel-heading h2{margin:0;color:#30394a;font-size:13px;font-weight:750}
+.project-details-page .details-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:17px}
+.project-details-page .details-info-grid>div{display:flex;flex-direction:column;gap:5px;min-width:0}
+.project-details-page .details-info-grid span{color:#8992a0;font-size:9px}
+.project-details-page .details-info-grid strong{color:#354052;font-size:10px;font-weight:700;overflow-wrap:anywhere}
+.project-details-page .details-label{display:flex;flex-direction:column;gap:7px;margin-top:11px;color:#626d7c;font-size:10px;font-weight:700}
+.project-details-page .details-label input,.project-details-page .details-label select,.project-details-page .details-label textarea{width:100%;min-height:37px;padding:9px 10px;border:1px solid #e2e6ec;border-radius:7px;outline:0;background:#fff;color:#354052;font:400 10px Inter,Arial,sans-serif}
+.project-details-page .details-label textarea{min-height:82px;resize:vertical;line-height:1.6}
+.project-details-page .details-label input:focus,.project-details-page .details-label select:focus,.project-details-page .details-label textarea:focus{border-color:#8d211b;box-shadow:0 0 0 3px #8d211b12}
+.project-details-page .details-form-actions{display:flex;justify-content:flex-end;margin-top:12px}
+.project-details-page .workflow-track{display:flex;flex-direction:column;gap:0;margin-top:15px}
+.project-details-page .workflow-step{display:flex;align-items:center;gap:10px;min-height:36px;color:#747e8d;font-size:10px}
+.project-details-page .workflow-dot{display:grid;place-items:center;width:23px;height:23px;flex:0 0 23px;border:1px solid #dfe3e9;border-radius:50%;background:#fff;color:#9aa2ad;font-size:9px}
+.project-details-page .workflow-dot.done{border-color:#e8c7c3;background:#f8eeed;color:#8d211b}
+.project-details-page .details-description{margin:0 0 12px;color:#8992a0;font-size:10px;line-height:1.65}
+.project-details-page .whatsapp-button{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:9px 12px;border-radius:7px;background:#eaf6ef;color:#28794b;font-size:10px;font-weight:700;text-decoration:none}
+.project-details-page .assigned-person{display:flex;align-items:center;gap:10px;margin-top:14px;padding:11px;border-radius:8px;background:#f8f9fb}
+.project-details-page .assigned-person .profile-avatar{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#f4e7e5;color:#8d211b;font-size:10px;font-weight:800}
+.project-details-page .assigned-person>div:last-child{display:flex;flex-direction:column;gap:4px}
+.project-details-page .assigned-person strong{color:#354052;font-size:10px}
+.project-details-page .assigned-person span{color:#929aa6;font-size:9px}
+.project-details-page .finance-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #f0f1f4}
+.project-details-page .finance-line:last-child{border-bottom:0}
+.project-details-page .finance-line span{color:#858e9b;font-size:9px}
+.project-details-page .finance-line strong{color:#354052;font-size:10px;font-weight:750;white-space:nowrap}
+.project-details-page .balance-line strong{color:#8d211b}
+.project-details-page .payment-pill{display:inline-flex;margin-top:10px;padding:5px 9px;border-radius:20px;background:#f1f3f6;color:#687384;font-size:8px;font-weight:750}
+.project-details-page .payment-pill.paid{background:#eaf6ef;color:#43825b}
+.project-details-page .payment-pill.partially-paid{background:#fff5e8;color:#b47b34}
+.project-details-page .payment-pill.unpaid{background:#fff0ed;color:#b65443}
+.project-details-page .approval-record,.project-details-page .approval-empty{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:13px;border-radius:8px;background:#f8f9fb;color:#8992a0}
+.project-details-page .approval-record svg{color:#43825b}
+.project-details-page .approval-empty{align-items:center;text-align:center;padding:22px 14px}
+.project-details-page .approval-empty svg{color:#a0a8b3}
+.project-details-page .approval-record strong,.project-details-page .approval-empty strong{color:#455164;font-size:10px}
+.project-details-page .approval-record span,.project-details-page .approval-empty span{color:#929aa6;font-size:9px;line-height:1.5}
+.project-details-page .approval-record p{margin:2px 0 0;color:#687384;font-size:10px;line-height:1.5}
+.project-details-page .approval-form{margin-top:12px}
+.project-details-page .approval-button{display:inline-flex;align-items:center;gap:7px;margin-top:10px}
+.project-details-page .upload-button{display:inline-flex;align-items:center;gap:7px;position:relative;cursor:pointer}
+.project-details-page .file-list{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.project-details-page .file-row{display:flex;align-items:center;gap:11px;padding:11px;border:1px solid #edf0f3;border-radius:8px;color:#8d211b}
+.project-details-page .file-row>div{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0}
+.project-details-page .file-row strong{overflow-wrap:anywhere;color:#354052;font-size:10px}
+.project-details-page .file-row span{color:#929aa6;font-size:8px}
+.project-details-page .icon-button{display:grid;place-items:center;width:30px;height:30px;border:1px solid #e8ebf0;border-radius:7px;background:#fff;color:#778190;cursor:pointer}
+.project-details-page .icon-button:hover{color:#8d211b;border-color:#e5c9c6}
+.project-details-page .storage-note{margin:13px 0 0;color:#929aa6;font-size:9px;line-height:1.6}
+.project-details-page .revision-form,.project-details-page .payment-form{display:flex;flex-direction:column;gap:11px;padding-bottom:15px;border-bottom:1px solid #edf0f3}
+.project-details-page .revision-form .primary-button,.project-details-page .payment-form .primary-button{align-self:flex-start;display:inline-flex;align-items:center;gap:7px}
+.project-details-page .revision-entry{display:flex;gap:11px;padding:15px 0;border-bottom:1px solid #f0f1f4}
+.project-details-page .revision-marker{display:grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:50%;background:#f8eeed;color:#8d211b}
+.project-details-page .revision-entry>div{display:flex;flex-direction:column;gap:5px}
+.project-details-page .revision-entry strong{color:#354052;font-size:10px}
+.project-details-page .revision-entry span{color:#929aa6;font-size:8px}
+.project-details-page .revision-entry p{margin:2px 0 0;color:#687384;font-size:10px;line-height:1.6}
+.project-details-page .payment-history-list{margin-top:14px}
+.project-details-page button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:900px){.project-details-page .details-layout{grid-template-columns:1fr}.project-details-page .details-side-column{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+@media(max-width:600px){.project-details-page .details-heading{flex-direction:column}.project-details-page .details-side-column{grid-template-columns:1fr}.project-details-page .details-panel{padding:15px}.project-details-page .details-info-grid{gap:12px}.project-details-page .details-tabs{gap:16px}}
